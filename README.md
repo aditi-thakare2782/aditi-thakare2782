@@ -1,16 +1,51 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aditi Thakare</h1>
 
-<!--
-**aditi-thakare2782/aditi-thakare2782** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Aspiring Software Developer | B.Sc. Computer Science Student 💻</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Learning, Building and Growing Every Day 🚀
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+- 🎓 B.Sc. Computer Science Student
+- 🌱 Currently Learning Python & Web Development
+- 🤖 Exploring Generative AI and Machine Learning
+- 💡 Interested in Software Development
+- 🎯 Goal: Become a Skilled Software Developer
+- 📍 Nashik, Maharashtra, India
+
+### 🛠️ Languages & Technologies
+
+- Python (Learning)
+- C Programming
+- HTML & CSS (Learning)
+- SQL
+- Git & GitHub
+
+### 📚 Currently Learning
+
+- Python Programming
+- Machine Learning
+- Deep Learning
+- Generative AI
+- AI Agents & API Integration
+
+### 🎯 My Goals
+
+- Build Real-World Projects
+- Improve Coding Skill
+- Learn New Technologies
+- Contribute to Open Source
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/aditi-thakare2782
+
+---
+
+<p align="center">
+  <b>✨ Keep Learning | Keep Building | Keep Growing ✨</b>
+</p>
