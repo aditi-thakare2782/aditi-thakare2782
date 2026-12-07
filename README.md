@@ -49,3 +49,23 @@
 <p align="center">
   <b>✨ Keep Learning | Keep Building | Keep Growing ✨</b>
 </p>
+---
+
+<h2 align="center">💻 My Tech Stack</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-Programming-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-Learning-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-Learning-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Tools-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+<h2 align="center">🚀 My Developer Journey</h2>
+
+<p align="center">
+  <b>Learn 📚 | Build 💻 | Improve 🌱 | Grow 🚀</b>
+</p>
+
+<h2 align="center">💙 Thank You for Visiting My Profile!</h2>
